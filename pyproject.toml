@@ -36,6 +36,7 @@ Repository = "https://github.com/kism/allow-list-app"
 
 [project.scripts]
 allowlistapp = "allowlistapp.__main__:main"
+allowlistapp-check = "allowlistapp.check:main"
 
 [build-system]
 requires = ["uv_build>=0.12.4,<0.14.0"]
